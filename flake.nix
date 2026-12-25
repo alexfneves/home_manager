@@ -3,7 +3,7 @@
 
   inputs = {
     # Specify the source of Home Manager and Nixpkgs.
-    nixpkgs.url = "github:nixos/nixpkgs/nixos-26.05";
+    nixpkgs.url = "github:nixos/nixpkgs/nixos-26.11";
     nixgl.url = "github:guibou/nixGL";
     # nixGL's own nixpkgs. Its NVIDIA driver wrapper (modules/programs/brave.nix)
     # must build against it: nixos-26.05 dropped the `kernel` argument that nixGL
@@ -38,7 +38,7 @@
     #   nix flake lock --update-input llama-dflash2
     llama-dflash2.url = "github:ggml-org/llama.cpp/xsn/dflash2";
     home-manager = {
-      url = "github:nix-community/home-manager/release-26.05";
+      url = "github:nix-community/home-manager/release-26.11";
       # inputs.nixpkgs.follows = "nixpkgs";
     };
     # The home dashboard: an Odin backend serving a single-file frontend with
