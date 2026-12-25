@@ -1,4 +1,4 @@
-{ pkgs }:
+{ pkgs, unstablePkgs }:
 {
   hostname = "gmktec";
   username = "alexfneves";
@@ -38,6 +38,6 @@
     proton-vpn
     python3
     discord
-    claude-code
+    unstablePkgs.claude-code
   ];
 }

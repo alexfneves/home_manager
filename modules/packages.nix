@@ -56,6 +56,7 @@
     spotatui
     spotify
     unstablePkgs.herdr
+    libreoffice
   ]
   # Conditional nodejs package
   ++ (if (hostConfig.enableNodejs or false) then with pkgs; [ nodejs ] else [])

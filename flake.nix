@@ -361,7 +361,7 @@ EOS
         };
     in let
       hosts = {
-        gmktec = import ./hosts/gmktec.nix { inherit pkgs; };
+        gmktec = import ./hosts/gmktec.nix { inherit pkgs unstablePkgs; };
         work-notebook = import ./hosts/work-notebook.nix { inherit pkgs; };
         yosemite = import ./hosts/yosemite.nix { inherit pkgs; };
       };
